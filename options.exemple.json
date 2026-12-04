@@ -1,0 +1,53 @@
+{
+  "appVersion": "1.0.0",
+  "appVersionCode": 1,
+  "backgroundColor": "#F2F4F3",
+  "display": "standalone",
+  "enableNotifications": false,
+  "enableSiteSettingsShortcut": true,
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": true
+    },
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "host": "VOTRE-ADRESSE.trycloudflare.com",
+  "iconUrl": "https://VOTRE-ADRESSE.trycloudflare.com/icon-512.png",
+  "maskableIconUrl": "https://VOTRE-ADRESSE.trycloudflare.com/icon-512.png",
+  "monochromeIconUrl": null,
+  "includeSourceCode": false,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "launcherName": "RoadsPlanner",
+  "name": "RoadsPlanner",
+  "navigationColor": "#B51621",
+  "navigationColorDark": "#B51621",
+  "navigationDividerColor": "#B51621",
+  "navigationDividerColorDark": "#B51621",
+  "orientation": "default",
+  "packageId": "fr.roadsplanner.app",
+  "shortcuts": [],
+  "signing": {
+    "file": null,
+    "alias": "roadsplanner",
+    "fullName": "RoadsPlanner",
+    "organization": "RoadsPlanner",
+    "organizationalUnit": "SAE",
+    "countryCode": "FR",
+    "keyPassword": "",
+    "storePassword": ""
+  },
+  "signingMode": "new",
+  "splashScreenFadeOutDuration": 300,
+  "startUrl": "/",
+  "themeColor": "#B51621",
+  "shareTarget": null,
+  "webManifestUrl": "https://VOTRE-ADRESSE.trycloudflare.com/manifest.webmanifest",
+  "pwaUrl": "https://VOTRE-ADRESSE.trycloudflare.com/",
+  "fullScopeUrl": "https://VOTRE-ADRESSE.trycloudflare.com/",
+  "minSdkVersion": 24,
+  "generatorApp": "PWABuilder"
+}

@@ -1,0 +1,17 @@
+# Clé de signature et ses mots de passe : à garder chez soi, jamais sur GitHub
+cle/
+*.keystore
+*.jks
+signing-key-info.txt
+
+# Fichiers générés
+options.json
+paquet/
+*.zip
+*.apk
+*.aab
+
+# Outil Cloudflare (à télécharger soi-même) et son journal
+cloudflared.exe
+cloudflared
+tunnel.log
